@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @Shadhaaa
 - 👀 I’m interested in coding
 - 🌱 I’m currently software engineering student
-- 📫 How to reach me : shadhanejmaoui@gmail.com
 
 <!---
 Shadhaaa/Shadhaaa is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
