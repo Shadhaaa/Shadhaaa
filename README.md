@@ -2,7 +2,7 @@
 <!-- Replace every USERNAME below with your GitHub username, and export the "README neon banner" artboard as assets/banner.png -->
 
 <p align="center">
-  <img src="banner.png" alt="Helloo — Software Engineer · AI Agents & RAG · SAP/ABAP · Full-stack" width="100%">
+  <img src="banner.svg" alt="Helloo — Software Engineer · AI Agents & RAG · SAP/ABAP · Full-stack" width="100%">
 </p>
 
 <p align="center">
