@@ -18,10 +18,8 @@
 
 ### TL;DR
 
-**Software engineer (ESPRIT) who ships across the whole stack** — enterprise SAP on one side, AI agents on the other, and enough DevOps in between to deploy both. Currently going deep on **agentic AI: RAG, tool-calling, and evaluation.**
+**Software engineer  who ships across the whole stack** — enterprise SAP on one side, AI agents on the other, and enough DevOps in between to deploy both. Currently going deep on **agentic AI: RAG, tool-calling, and evaluation.**
 
-> [!TIP]
-> Hiring for an AI / full-stack / SAP role with visa sponsorship? → **[Let's talk](mailto:YOUR_EMAIL)**
 
 ---
 
